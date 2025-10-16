@@ -1,0 +1,16 @@
+{
+  "name": "selenium-test-website",
+  "version": "1.0.0",
+  "description": "A simple web application for testing Selenium automation and LambdaTest Tunnel features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["selenium", "testing", "automation", "lambdatest"],
+  "author": "QA Developer",
+  "license": "MIT"
+}
